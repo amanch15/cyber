@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Threats - CyberShield</title>
+    <link rel="stylesheet" href="assets/threats.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>CyberShield</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="threats.html" class="nav-link active"><i class="fas fa-exclamation-triangle"></i> Threats</a></li>
+                <li><a href="tips.html" class="nav-link"><i class="fas fa-check-circle"></i> Tips</a></li>
+                <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+            </ul>
+            <button class="dark-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>🚨 <span class="gradient-text">Cyber Threats</span></h1>
+            <p>95% preventable • $6.5T annual cost • 300K daily attacks</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">90%</span>
+                    <span>Start with Phishing</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">$1.5B</span>
+                    <span>Ransomware Payments</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">81%</span>
+                    <span>Weak Passwords</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Threats Grid -->
+    <section class="threats-grid">
+        <div class="threat-card phishing" data-threat="phishing">
+            <div class="threat-icon">
+                <i class="fas fa-envelope-open-text"></i>
+            </div>
+            <h3>Phishing Attacks</h3>
+            <p>Fake emails & websites stealing credentials. 90% of breaches start here.</p>
+            <div class="threat-stats">
+                <span>300K daily</span>
+                <span>74% success rate</span>
+            </div>
+            <div class="threat-actions">
+                <span class="risk-badge high">HIGH RISK</span>
+                <a href="https://www.cloudflare.com/en-gb/learning/access-management/phishing-attack/" target="_blank" class="learn-more-btn">
+        Learn More
+    </a>
+            </div>
+        </div>
+
+<div class="threat-card malware" data-threat="malware">
+    <div class="threat-icon">
+        <i class="fas fa-bug"></i>
+    </div>
+    <h3>Malware</h3>
+    <p>Viruses, trojans, spyware infecting devices through downloads.</p>
+    <div class="threat-stats">
+        <span>1.2M daily</span>
+        <span>$4.5T damage</span>
+    </div>
+    <div class="threat-actions">
+        <span class="risk-badge critical">CRITICAL</span>
+        <a href="https://www.cloudflare.com/en-gb/learning/ddos/glossary/malware/" target="_blank" class="learn-more-btn">
+            Learn More
+        </a>
+    </div>
+</div>
+        </div>
+
+        <div class="threat-card ransomware" data-threat="ransomware">
+            <div class="threat-icon">
+                <i class="fas fa-lock"></i>
+            </div>
+            <h3>Ransomware</h3>
+            <p>Encrypts files demanding payment. Targets hospitals & businesses.</p>
+            <div class="threat-stats">
+                <span>$1.5B paid</span>
+                <span>500K victims</span>
+            </div>
+            <div class="threat-actions">
+                <span class="risk-badge high">HIGH RISK</span>
+                <a href="https://www.cloudflare.com/en-gb/learning/security/ransomware/what-is-ransomware/" target="_blank" class="learn-more-btn">
+            Learn More
+                </a>
+            </div>
+        </div>
+
+        <div class="threat-card password" data-threat="password">
+            <div class="threat-icon">
+                <i class="fas fa-key"></i>
+            </div>
+            <h3>Password Attacks</h3>
+            <p>Brute force, dictionary, credential stuffing exploiting weak passwords.</p>
+            <div class="threat-stats">
+                <span>81% breaches</span>
+                <span>15B credentials</span>
+            </div>
+            <div class="threat-actions">
+                <span class="risk-badge high">HIGH RISK</span>
+                <a href="https://www.ontinue.com/password-attack/" target="_blank" class="learn-more-btn">
+            Learn More
+                </a>
+
+            </div>
+        </div>
+
+        <div class="threat-card social" data-threat="social">
+            <div class="threat-icon">
+                <i class="fas fa-users"></i>
+            </div>
+            <h3>Social Engineering</h3>
+            <p>Psychological manipulation tricking people into security mistakes.</p>
+            <div class="threat-stats">
+                <span>98% human error</span>
+                <span>Most dangerous</span>
+            </div>
+            <div class="threat-actions">
+                <span class="risk-badge critical">CRITICAL</span>
+                <a href="https://www.cloudflare.com/en-gb/learning/security/threats/social-engineering-attack/" target="_blank" class="learn-more-btn">
+            Learn More
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="cta-content">
+            <h2>🛡️ Knowledge = Protection</h2>
+            <p>Understanding these threats protects you from 95% of attacks</p>
+            <a href="tips.html" class="cta-btn">Safety Tips →</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 CyberShield. Stay vigilant. Stay secure.</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>

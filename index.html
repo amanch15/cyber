@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield - Stay Safe Online</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <button id="darkToggle" class="dark-toggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>CyberShield</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="threats.html" class="nav-link"><i class="fas fa-exclamation-triangle"></i> Threats</a></li>
+                <li><a href="tips.html" class="nav-link"><i class="fas fa-check-circle"></i> Tips</a></li>
+                <li><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">Stay Safe in the <span class="gradient-text">Digital World</span></h1>
+            <p class="hero-subtitle fade-in">95% of cyber attacks are preventable with basic security practices</p>
+            <div class="hero-stats fade-in">
+                <div class="stat">
+                    <div class="stat-number">300K+</div>
+                    <div>Daily Attacks</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">$6T</div>
+                    <div>Annual Cost</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">94%</div>
+                    <div>Preventable</div>
+                </div>
+            </div>
+            <div class="hero-buttons fade-in">
+                <a href="tips.html" class="btn btn-primary">🛡️ Safety Tips</a>
+                <a href="threats.html" class="btn btn-secondary">🚨 View Threats</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <i class="fas fa-shield-halved hero-icon"></i>
+        </div>
+    </section>
+
+    <!-- Threats Preview -->
+    <section class="threats-preview section fade-in-up">
+        <div class="container">
+            <h2 class="section-title">🚨 Common Cyber Threats</h2>
+            <div class="threats-grid">
+                <div class="threat-card" data-threat="phishing">
+                    <div class="threat-icon">
+                        <i class="fas fa-envelope-open-text"></i>
+                    </div>
+                    <h3>Phishing Attacks</h3>
+                    <p>Fake emails tricking you into revealing sensitive information</p>
+                    <a href="threats.html#phishing" class="btn btn-small">Learn More</a>
+                </div>
+                <div class="threat-card" data-threat="malware">
+                    <div class="threat-icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <h3>Malware</h3>
+                    <p>Virus, trojans, and ransomware infecting your devices</p>
+                    <a href="threats.html#malware" class="btn btn-small">Learn More</a>
+                </div>
+                <div class="threat-card" data-threat="ransomware">
+                    <div class="threat-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>Ransomware</h3>
+                    <p>Encrypts your files and demands payment</p>
+                    <a href="threats.html#ransomware" class="btn btn-small">Learn More</a>
+                </div>
+                <div class="threat-card" data-threat="password">
+                    <div class="threat-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3>Password Attacks</h3>
+                    <p>Brute force and credential stuffing attacks</p>
+                    <a href="threats.html#password" class="btn btn-small">Learn More</a>
+                </div>
+                <div class="threat-card" data-threat="social">
+                    <div class="threat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Social Engineering</h3>
+                    <p>Manipulating people to divulge confidential info</p>
+                    <a href="threats.html#social" class="btn btn-small">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Preview -->
+    <section class="tips-preview section fade-in-up">
+        <div class="container">
+            <h2 class="section-title">✅ Essential Safety Tips</h2>
+            <div class="tips-list">
+                <div class="tip-item">
+                    <div class="tip-icon"><i class="fas fa-lock"></i></div>
+                    <div>
+                        <h3><strong>Use Strong Passwords</strong></h3>
+                        <p>12+ characters, numbers, symbols. Use password manager</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-icon"><i class="fas fa-fingerprint"></i></div>
+                    <div>
+                        <h3><strong>Enable 2FA Everywhere</strong></h3>
+                        <p>Two-factor authentication adds extra security layer</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-icon"><i class="fas fa-link-slash"></i></div>
+                    <div>
+                        <h3><strong>Avoid Suspicious Links</strong></h3>
+                        <p>Hover to check URL before clicking</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-icon"><i class="fas fa-download"></i></div>
+                    <div>
+                        <h3><strong>Keep Software Updated</strong></h3>
+                        <p>Security patches fix known vulnerabilities</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-icon"><i class="fas fa-shield-virus"></i></div>
+                    <div>
+                        <h3><strong>Use Antivirus Software</strong></h3>
+                        <p>Real-time protection against malware</p>
+                    </div>
+                </div>
+            </div>
+            <div class="section-cta">
+                <a href="tips.html" class="btn btn-primary btn-large">View All Tips</a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>CyberShield</span>
+                    </div>
+                    <p>Empowering you with cybersecurity knowledge to stay safe online.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="threats.html">Threats</a></li>
+                        <li><a href="tips.html">Tips</a></li>
+                        <li><a href="quiz.html">Quiz</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Stay Safe</h3>
+                    <p>"The best defense is knowledge and preparation."</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CyberShield. All rights reserved. | Made with ❤️ for cybersecurity awareness</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/main.js"></script>
+</body>
+</html>

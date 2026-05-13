@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybersecurity Tips - Stay Safe Online</title>
+    <link rel="stylesheet" href="assets/tips.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>CyberShield</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#tips" class="nav-link">Tips</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#quiz" class="nav-link">Quiz</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#resources" class="nav-link">Resources</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Stay Safe in the Digital World</h1>
+            <p>Essential cybersecurity tips to protect yourself from online threats</p>
+            <button class="cta-button" onclick="scrollToSection('tips')">
+                <i class="fas fa-shield-alt"></i>
+                Get Started
+            </button>
+        </div>
+        <div class="hero-animation">
+            <div class="security-icon">
+                <i class="fas fa-lock"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section id="tips" class="tips-section">
+        <div class="container">
+            <h2>Top 12 Cybersecurity Tips</h2>
+            <div class="tips-grid">
+                <div class="tip-card" data-category="password">
+                    <div class="tip-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3>Use Strong Passwords</h3>
+                    <p>Use at least 12 characters with uppercase, lowercase, numbers, and symbols. Use a password manager.</p>
+                    <div class="tip-actions">
+                        <button class="tip-btn" onclick="copyTip('Use at least 12 characters with uppercase, lowercase, numbers, and symbols. Use a password manager.')">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tip-card" data-category="2fa">
+                    <div class="tip-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Enable 2FA</h3>
+                    <p>Two-factor authentication adds an extra layer of security to your accounts.</p>
+                    <div class="tip-actions">
+                        <button class="tip-btn" onclick="copyTip('Enable two-factor authentication on all accounts')">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tip-card" data-category="update">
+                    <div class="tip-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3>Keep Software Updated</h3>
+                    <p>Regular updates patch security vulnerabilities in your software and devices.</p>
+                    <div class="tip-actions">
+                        <button class="tip-btn" onclick="copyTip('Enable automatic updates for OS, apps, and browsers')">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tip-card" data-category="phishing">
+                    <div class="tip-icon">
+                        <i class="fas fa-fish"></i>
+                    </div>
+                    <h3>Watch for Phishing</h3>
+                    <p>Don't click suspicious links or download attachments from unknown sources.</p>
+                    <div class="tip-actions">
+                        <button class="tip-btn" onclick="copyTip('Verify sender before clicking links or attachments')">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tip-card" data-category="vpn">
+                    <div class="tip-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Use VPN on Public WiFi</h3>
+                    <p>Encrypt your internet connection when using public networks.</p>
+                    <div class="tip-actions">
+                        <button class="tip-btn" onclick="copyTip('Always use VPN on public WiFi networks')">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tip-card" data-category="backup">
+                    <div class="tip-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                    <h3>Regular Backups</h3>
+                    <p>Follow 3-2-1 rule: 3 copies, 2 different media, 1 offsite.</p>
+                    <div class="tip-actions">
+                        <button class="tip-btn" onclick="copyTip('Follow 3-2-1 backup rule: 3 copies, 2 media, 1 offsite')">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tip-card" data-category="antivirus">
+                    <div class="tip-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <h3>Use Antivirus Software</h3>
+                    <p>Keep real-time protection enabled and run regular scans.</p>
+                    <div class="tip-actions">
+                        <button class="tip-btn" onclick="copyTip('Use reputable antivirus with real-time protection')">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tip-card" data-category="privacy">
+                    <div class="tip-icon">
+                        <i class="fas fa-eye-slash"></i>
+                    </div>
+                    <h3>Adjust Privacy Settings</h3>
+                    <p>Review and tighten privacy settings on social media and apps.</p>
+                    <div class="tip-actions">
+                        <button class="tip-btn" onclick="copyTip('Review and limit app permissions regularly')">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tip-card" data-category="downloads">
+                    <div class="tip-icon">
+                        <i class="fas fa-download"></i>
+                    </div>
+                    <h3>Be Careful with Downloads</h3>
+                    <p>Only download from trusted sources and scan files first.</p>
+                    <div class="tip-actions">
+                        <button class="tip-btn" onclick="copyTip('Scan all downloads with antivirus before opening')">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tip-card" data-category="wifi">
+                    <div class="tip-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Secure Your WiFi</h3>
+                    <p>Change default router password and use WPA3 encryption.</p>
+                    <div class="tip-actions">
+                        <button class="tip-btn" onclick="copyTip('Change default router password and use WPA3')">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tip-card" data-category="social">
+                    <div class="tip-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Think Before You Share</h3>
+                    <p>Avoid oversharing personal information online.</p>
+                    <div class="tip-actions">
+                        <button class="tip-btn" onclick="copyTip('Think before posting personal information online')">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tip-card" data-category="mobile">
+                    <div class="tip-icon">
+                        <i class="fas fa-mobile"></i>
+                    </div>
+                    <h3>Secure Your Mobile</h3>
+                    <p>Use biometric lock, encryption, and remote wipe capability.</p>
+                    <div class="tip-actions">
+                        <button class="tip-btn" onclick="copyTip('Use biometric lock and enable remote wipe')">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Tips</button>
+                <button class="filter-btn" data-filter="password">Passwords</button>
+                <button class="filter-btn" data-filter="phishing">Phishing</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="wifi">Network</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="quiz-section">
+        <div class="container">
+            <h2>Test Your Knowledge</h2>
+            <div class="quiz-container">
+                <div class="question-card">
+                    <div class="question-header">
+                        <span class="question-number">Question <span id="current-question">1</span>/5</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                    </div>
+                    <div class="question" id="question-text"></div>
+                    <div class="options" id="options"></div>
+                    <button class="quiz-btn" id="next-btn" onclick="nextQuestion()" disabled>Next</button>
+                </div>
+            </div>
+            <div class="quiz-results" id="quiz-results" style="display: none;">
+                <h3 id="final-score"></h3>
+                <p id="score-message"></p>
+                <button class="quiz-btn" onclick="restartQuiz()">Take Quiz Again</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="resources-section">
+        <div class="container">
+            <h2>Additional Resources</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <i class="fas fa-external-link-alt"></i>
+                    <h3>Official Guides</h3>
+                    <p>CISA, NIST, and cybersecurity agency resources</p>
+                    <a href="https://www.cisa.gov/topics/cybersecurity-best-practices" target="_blank">Visit CISA</a>
+                </div>
+                <div class="resource-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Free Training</h3>
+                    <p>Cybersecurity awareness training courses</p>
+                    <a href="https://www.cybersecuritychallenge.org.uk/" target="_blank">Free Training</a>
+                </div>
+                <div class="resource-card">
+                    <i class="fas fa-book"></i>
+                    <h3>Password Checkers</h3>
+                    <p>Test your password strength</p>
+                    <a href="https://haveibeenpwned.com/Passwords" target="_blank">Check Passwords</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CyberSafe. Stay secure online. <i class="fas fa-shield-alt"></i></p>
+        </div>
+    </footer>
+
+    <script src="assets/main.js"></script>
+    <script src="assets/tips.js"></script>
+</body>
+</html>
